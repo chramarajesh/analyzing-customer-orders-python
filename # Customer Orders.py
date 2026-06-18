@@ -39,7 +39,7 @@ customer_classification = {}
 for customer, total in customer_total.items():
 
     if total > 100:
-        customer_classification[customer] = "High Value Buyer"
+        customer_classification[customer] = "High Value Buyer."
 
     elif total >= 50:
         customer_classification[customer] = "Moderate Buyer"
